@@ -8,6 +8,8 @@
     "build": "tsc -b && vite build",
     "preview": "vite preview",
     "typecheck": "tsc --noEmit",
+    "test": "node --test tests/*.test.mjs",
+    "verify:prod-parity": "node scripts/verify-production-parity.mjs",
     "fetch-pets": "node scripts/fetch-codex-pets.mjs"
   },
   "dependencies": {

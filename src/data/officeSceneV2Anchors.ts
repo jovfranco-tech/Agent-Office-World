@@ -40,7 +40,7 @@ export const V2_ANCHORS: V2Anchor[] = [
 
   // Reception
   { id: "v2a-rec-1", zoneId: "reception", x: 12, y: 3, activity: "reception", nearbyFurnitureId: furnitureAt(12, 3, "chair")!, preferredRoles: ["Documentation"] },
-  { id: "v2a-rec-2", zoneId: "reception", x: 13, y: 3, activity: "reception", nearbyFurnitureId: furnitureAt(13, 3, "sofa")! },
+  { id: "v2a-rec-2", zoneId: "reception", x: 13, y: 3, activity: "reception", nearbyFurnitureId: furnitureAt(13, 4, "sofa")! },
 
   // Engineering (in front of desks)
   { id: "v2a-eng-1", zoneId: "engineering-pods", x: 20, y: 3, activity: "engineering", nearbyFurnitureId: furnitureAt(20, 3, "chair")!, preferredRoles: ["Coding", "Infra", "Automation"] },
