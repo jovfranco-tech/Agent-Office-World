@@ -1,0 +1,4 @@
+# Avatar asset reuse — design proposal
+2026-12-15 | PROPOSAL ONLY / NOT IMPLEMENTED
+The public Agent Office World remains a deterministic browser simulation. Future optional avatar art could use original low-poly or voxel-like 3D models rendered to a retro aesthetic, with reusable idle and walking animations, accessible textual status, reduced motion and a lightweight fallback. Validate skeleton deformation, clip seams, scale, axes, material rights, frame times, payload size and compatibility before adoption. Do not replace the existing office runtime or imply real agent work. No imported franchise characters, third-party sprites, model weights, or animation packs without rights review. Reference: [3D-to-retro-game workflow](https://www.youtube.com/watch?v=Ozpx0XSvSeI), creator demonstration only; no source/assets adopted. No installation, generation, implementation, hosting or deployment changes. Tests NOT_RUN.
+
